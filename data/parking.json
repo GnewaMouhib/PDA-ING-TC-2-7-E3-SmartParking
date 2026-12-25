@@ -1,0 +1,247 @@
+{
+  "entree": "E1",
+  "noeuds": [
+    "E1",
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16"
+  ],
+  "aretes": [
+    [
+      "E1",
+      "I1",
+      10
+    ],
+    [
+      "I1",
+      "I2",
+      12
+    ],
+    [
+      "I2",
+      "I3",
+      15
+    ],
+    [
+      "I3",
+      "I4",
+      12
+    ],
+    [
+      "I4",
+      "I1",
+      18
+    ],
+    [
+      "I1",
+      "P1",
+      3
+    ],
+    [
+      "I1",
+      "P2",
+      5
+    ],
+    [
+      "I1",
+      "P3",
+      7
+    ],
+    [
+      "I1",
+      "P4",
+      9
+    ],
+    [
+      "I2",
+      "P5",
+      3
+    ],
+    [
+      "I2",
+      "P6",
+      5
+    ],
+    [
+      "I2",
+      "P7",
+      7
+    ],
+    [
+      "I2",
+      "P8",
+      9
+    ],
+    [
+      "I3",
+      "P9",
+      3
+    ],
+    [
+      "I3",
+      "P10",
+      5
+    ],
+    [
+      "I3",
+      "P11",
+      7
+    ],
+    [
+      "I3",
+      "P12",
+      9
+    ],
+    [
+      "I4",
+      "P13",
+      3
+    ],
+    [
+      "I4",
+      "P14",
+      5
+    ],
+    [
+      "I4",
+      "P15",
+      7
+    ],
+    [
+      "I4",
+      "P16",
+      9
+    ]
+  ],
+  "places": [
+    {
+      "code": "P1",
+      "zone": "A",
+      "noeud_id": "P1",
+      "etat": "OCCUPEE",
+      "id": 1
+    },
+    {
+      "code": "P2",
+      "zone": "A",
+      "noeud_id": "P2",
+      "etat": "LIBRE",
+      "id": 2
+    },
+    {
+      "code": "P3",
+      "zone": "A",
+      "noeud_id": "P3",
+      "etat": "OCCUPEE",
+      "id": 3
+    },
+    {
+      "code": "P4",
+      "zone": "A",
+      "noeud_id": "P4",
+      "etat": "LIBRE",
+      "id": 4
+    },
+    {
+      "code": "P5",
+      "zone": "A",
+      "noeud_id": "P5",
+      "etat": "LIBRE",
+      "id": 5
+    },
+    {
+      "code": "P6",
+      "zone": "A",
+      "noeud_id": "P6",
+      "etat": "LIBRE",
+      "id": 6
+    },
+    {
+      "code": "P7",
+      "zone": "A",
+      "noeud_id": "P7",
+      "etat": "LIBRE",
+      "id": 7
+    },
+    {
+      "code": "P8",
+      "zone": "A",
+      "noeud_id": "P8",
+      "etat": "LIBRE",
+      "id": 8
+    },
+    {
+      "code": "P9",
+      "zone": "B",
+      "noeud_id": "P9",
+      "etat": "LIBRE",
+      "id": 9
+    },
+    {
+      "code": "P10",
+      "zone": "B",
+      "noeud_id": "P10",
+      "etat": "OCCUPEE",
+      "id": 10
+    },
+    {
+      "code": "P11",
+      "zone": "B",
+      "noeud_id": "P11",
+      "etat": "LIBRE",
+      "id": 11
+    },
+    {
+      "code": "P12",
+      "zone": "B",
+      "noeud_id": "P12",
+      "etat": "LIBRE",
+      "id": 12
+    },
+    {
+      "code": "P13",
+      "zone": "B",
+      "noeud_id": "P13",
+      "etat": "LIBRE",
+      "id": 13
+    },
+    {
+      "code": "P14",
+      "zone": "B",
+      "noeud_id": "P14",
+      "etat": "LIBRE",
+      "id": 14
+    },
+    {
+      "code": "P15",
+      "zone": "B",
+      "noeud_id": "P15",
+      "etat": "LIBRE",
+      "id": 15
+    },
+    {
+      "code": "P16",
+      "zone": "B",
+      "noeud_id": "P16",
+      "etat": "LIBRE",
+      "id": 16
+    }
+  ]
+}
